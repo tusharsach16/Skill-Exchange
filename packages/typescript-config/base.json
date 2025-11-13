@@ -1,6 +1,14 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
   "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@ui/*": ["../ui/src/*"],
+      "@types/*": ["../types/*"],
+      "@utils/*": ["../utils/*"],
+      "@prisma": ["../prisma/index.ts"],
+      "@redis": ["../redis/index.ts"]
+    },
     "declaration": true,
     "declarationMap": true,
     "esModuleInterop": true,
